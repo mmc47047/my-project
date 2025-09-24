@@ -2,7 +2,8 @@
 
 int main()
 {
-	printf("Hello Git");
-
+	printf("Hello Git\n");
+	printf("Hello Intel\n");
+	printf("Hello KCCI\n");
 	return 0;
 }
